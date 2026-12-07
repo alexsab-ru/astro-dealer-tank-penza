@@ -18,7 +18,7 @@
 		}
 	}
 	&.black {
-		@apply bg-black border-black hover:bg-gray-800 hover:border-gray-800;
+		@apply bg-black border-black text-white hover:bg-gray-800 hover:border-gray-800 hover:text-white;
 		&.btn-o {
 			@apply bg-transparent text-black hover:bg-black hover:text-white;
 		}

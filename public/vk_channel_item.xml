@@ -2,37 +2,13 @@
 <channel>
   <title>Автомобили</title>
   <item>
-    <id>EEYFF7A50TA002452</id>
-    <link>https://tank-penza.ru/cars/tank-300-20-4wd-at-218-hp-city-drive-black-2026/</link>
-    <brand>Tank</brand>
-    <model>300</model>
-    <year>2026</year>
-    <title>Tank 300 Сити Драйв 2026</title>
-    <image_link>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A50TA002452/0/full.webp?v=ddb78634def3</image_link>
-    <price>4799000 RUB</price>
-    <sale_price>4299000 RUB</sale_price>
-    <min_price>4299000 RUB</min_price>
-    <max_price>4799000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Tank 300, Сити Драйв, 2.0 4WD AT (218 л.с.), 2026 г.</description>
-    <exterior_color>Черный</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>EEYFF7A50TA002452</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>EEYFF7A53TA001991</id>
     <link>https://tank-penza.ru/cars/tank-300-20-4wd-at-218-hp-premium-black-2026/</link>
     <brand>Tank</brand>
     <model>300</model>
     <year>2026</year>
     <title>Tank 300 Премиум 2026</title>
-    <image_link>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A53TA001991/0/full.webp?v=acead1d9097f</image_link>
+    <image_link>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A53TA001991/0/full.webp?v=a9c0d0fafa3f</image_link>
     <price>4899000 RUB</price>
     <sale_price>4449000 RUB</sale_price>
     <min_price>4449000 RUB</min_price>
@@ -56,7 +32,7 @@
     <model>300</model>
     <year>2026</year>
     <title>Tank 300 Сити Премиум 2026</title>
-    <image_link>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A57TA001444/0/full.webp?v=a0549511587e</image_link>
+    <image_link>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A57TA001444/0/full.webp?v=15c1ac9aafc8</image_link>
     <price>5249000 RUB</price>
     <sale_price>4799000 RUB</sale_price>
     <min_price>4799000 RUB</min_price>
@@ -80,7 +56,7 @@
     <model>300</model>
     <year>2026</year>
     <title>Tank 300 Сити Премиум 2026</title>
-    <image_link>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A58TA002960/0/full.webp?v=986ad21b576d</image_link>
+    <image_link>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A58TA002960/0/full.webp?v=98e6f730e405</image_link>
     <price>5249000 RUB</price>
     <sale_price>4799000 RUB</sale_price>
     <min_price>4799000 RUB</min_price>
@@ -104,7 +80,7 @@
     <model>300</model>
     <year>2026</year>
     <title>Tank 300 Премиум 2026</title>
-    <image_link>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A59TA000702/0/full.webp?v=3acef4ca9305</image_link>
+    <image_link>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A59TA000702/0/full.webp?v=6cf7bf49a2aa</image_link>
     <price>4899000 RUB</price>
     <sale_price>4449000 RUB</sale_price>
     <min_price>4449000 RUB</min_price>
@@ -128,7 +104,7 @@
     <model>300</model>
     <year>2026</year>
     <title>Tank 300 Премиум 2026</title>
-    <image_link>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFF7A56TJ685431/0/full.webp?v=7bbaadc26235</image_link>
+    <image_link>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFF7A56TJ685431/0/full.webp?v=47139f97e934</image_link>
     <price>4899000 RUB</price>
     <sale_price>4449000 RUB</sale_price>
     <min_price>4449000 RUB</min_price>
@@ -152,7 +128,7 @@
     <model>300</model>
     <year>2026</year>
     <title>Tank 300 Премиум 2026</title>
-    <image_link>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFF7A58TJ679730/0/full.webp?v=b052f1d8d6e7</image_link>
+    <image_link>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFF7A58TJ679730/0/full.webp?v=9b429b812884</image_link>
     <price>4899000 RUB</price>
     <sale_price>4449000 RUB</sale_price>
     <min_price>4449000 RUB</min_price>
@@ -176,7 +152,7 @@
     <model>400</model>
     <year>2026</year>
     <title>Tank 400 Премиум 25MY 2026</title>
-    <image_link>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFF8A66TM612749/0/full.webp?v=613413a8f7c6</image_link>
+    <image_link>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFF8A66TM612749/0/full.webp?v=a79801d492e7</image_link>
     <price>6299000 RUB</price>
     <sale_price>5799000 RUB</sale_price>
     <min_price>5799000 RUB</min_price>
@@ -200,7 +176,7 @@
     <model>500</model>
     <year>2026</year>
     <title>Tank 500 Премиум 25MY 2026</title>
-    <image_link>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFF9A61TM615855/0/full.webp?v=bff18c0a9aff</image_link>
+    <image_link>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFF9A61TM615855/0/full.webp?v=08c3b49ad45a</image_link>
     <price>8449000 RUB</price>
     <sale_price>7599000 RUB</sale_price>
     <min_price>7599000 RUB</min_price>
@@ -224,7 +200,7 @@
     <model>500</model>
     <year>2026</year>
     <title>Tank 500 Премиум 25MY 2026</title>
-    <image_link>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFF9A67TM615925/0/full.webp?v=ea947b397987</image_link>
+    <image_link>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFF9A67TM615925/0/full.webp?v=2087b5bf8c66</image_link>
     <price>8449000 RUB</price>
     <sale_price>7599000 RUB</sale_price>
     <min_price>7599000 RUB</min_price>

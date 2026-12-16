@@ -79,6 +79,48 @@
       </images>
     </car>
     <car>
+      <unique_id>EEYFF7A57TA003310</unique_id>
+      <url>https://tank-penza.ru/cars/tank-300-20-4wd-at-220-hp-city-adventure-25my-black-2026/</url>
+      <mark_id>Tank</mark_id>
+      <folder_id>300</folder_id>
+      <year>2026</year>
+      <vin>EEYFF7A57TA003310</vin>
+      <price>4799000</price>
+      <sale_price>4349000</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>450000</max_benefit>
+      <color>черный</color>
+      <availability>В наличии</availability>
+      <body_type>Внедорожник</body_type>
+      <description>Автомобиль Tank 300, Сити Драйв 25MY, 2.0 4WD AT (220 л.с.), 2026 г., черный</description>
+      <images>
+        <image>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A57TA003310/0/full.webp?v=c8e7e3e942eb</image>
+        <image>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A57TA003310/1/full.webp?v=566fb9db79e4</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>EEYFF7A58TA000853</unique_id>
+      <url>https://tank-penza.ru/cars/tank-300-20-4wd-at-218-hp-premium-black-2026/</url>
+      <mark_id>Tank</mark_id>
+      <folder_id>300</folder_id>
+      <year>2026</year>
+      <vin>EEYFF7A58TA000853</vin>
+      <price>4899000</price>
+      <sale_price>4449000</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>450000</max_benefit>
+      <color>черный</color>
+      <availability>В наличии</availability>
+      <body_type>Внедорожник</body_type>
+      <description>Автомобиль Tank 300, Премиум, 2.0 4WD AT (218 л.с.), 2026 г., черный</description>
+      <images>
+        <image>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A58TA000853/0/full.webp?v=3facb10cae57</image>
+        <image>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A58TA000853/1/full.webp?v=2a09b265b05f</image>
+      </images>
+    </car>
+    <car>
       <unique_id>EEYFF7A59TA000702</unique_id>
       <url>https://tank-penza.ru/cars/tank-300-20-4wd-at-218-hp-premium-gray-2026/</url>
       <mark_id>Tank</mark_id>

@@ -2,6 +2,30 @@
 <channel>
   <title>Автомобили</title>
   <item>
+    <id>EEYFF7A52TA002954</id>
+    <link>https://tank-penza.ru/cars/tank-300-20-4wd-at-220-hp-city-premium-25my-gray-2026/</link>
+    <brand>Tank</brand>
+    <model>300</model>
+    <year>2026</year>
+    <title>Tank 300 Сити Премиум 25MY 2026</title>
+    <image_link>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A52TA002954/0/full.webp?v=dddb2b7e7a6c</image_link>
+    <price>5249000 RUB</price>
+    <sale_price>4949000 RUB</sale_price>
+    <min_price>4949000 RUB</min_price>
+    <max_price>5249000 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Tank 300, Сити Премиум 25MY, 2.0 4WD AT (220 л.с.), 2026 г.</description>
+    <exterior_color>Серый</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>suv</body_style>
+    <vin>EEYFF7A52TA002954</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
     <id>EEYFF7A53TA001991</id>
     <link>https://tank-penza.ru/cars/tank-300-20-4wd-at-218-hp-premium-black-2026/</link>
     <brand>Tank</brand>
@@ -22,54 +46,6 @@
     </mileage>
     <body_style>suv</body_style>
     <vin>EEYFF7A53TA001991</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>EEYFF7A53TA001992</id>
-    <link>https://tank-penza.ru/cars/tank-300-20-4wd-at-218-hp-premium-black-2026/</link>
-    <brand>Tank</brand>
-    <model>300</model>
-    <year>2026</year>
-    <title>Tank 300 Премиум 2026</title>
-    <image_link>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A53TA001992/0/full.webp?v=a9c0d0fafa3f</image_link>
-    <price>4899000 RUB</price>
-    <sale_price>4449000 RUB</sale_price>
-    <min_price>4449000 RUB</min_price>
-    <max_price>4899000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Tank 300, Премиум, 2.0 4WD AT (218 л.с.), 2026 г.</description>
-    <exterior_color>Черный</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>EEYFF7A53TA001992</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>EEYFF7A53TA001993</id>
-    <link>https://tank-penza.ru/cars/tank-300-20-4wd-at-218-hp-premium-black-2026/</link>
-    <brand>Tank</brand>
-    <model>300</model>
-    <year>2026</year>
-    <title>Tank 300 Премиум 2026</title>
-    <image_link>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A53TA001993/0/full.webp?v=a9c0d0fafa3f</image_link>
-    <price>4899000 RUB</price>
-    <sale_price>4449000 RUB</sale_price>
-    <min_price>4449000 RUB</min_price>
-    <max_price>4899000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Tank 300, Премиум, 2.0 4WD AT (218 л.с.), 2026 г.</description>
-    <exterior_color>Черный</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>EEYFF7A53TA001993</vin>
     <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
@@ -98,50 +74,26 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>EEYFF7A57TA001445</id>
-    <link>https://tank-penza.ru/cars/tank-300-20-4wd-at-218-hp-city-premium-gray-2026/</link>
+    <id>EEYFF7A57TA002903</id>
+    <link>https://tank-penza.ru/cars/tank-300-20-4wd-at-220-hp-city-premium-25my-black-2026/</link>
     <brand>Tank</brand>
     <model>300</model>
     <year>2026</year>
-    <title>Tank 300 Сити Премиум 2026</title>
-    <image_link>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A57TA001445/0/full.webp?v=15c1ac9aafc8</image_link>
+    <title>Tank 300 Сити Премиум 25MY 2026</title>
+    <image_link>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A57TA002903/2/full.webp?v=34e17ba446ee</image_link>
     <price>5249000 RUB</price>
-    <sale_price>4799000 RUB</sale_price>
-    <min_price>4799000 RUB</min_price>
+    <sale_price>4949000 RUB</sale_price>
+    <min_price>4949000 RUB</min_price>
     <max_price>5249000 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Tank 300, Сити Премиум, 2.0 4WD AT (218 л.с.), 2026 г.</description>
-    <exterior_color>Серый</exterior_color>
+    <description>Автомобиль Tank 300, Сити Премиум 25MY, 2.0 4WD AT (220 л.с.), 2026 г.</description>
+    <exterior_color>Черный</exterior_color>
     <mileage>
       <value>0</value>
       <unit>KM</unit>
     </mileage>
     <body_style>suv</body_style>
-    <vin>EEYFF7A57TA001445</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>EEYFF7A57TA001446</id>
-    <link>https://tank-penza.ru/cars/tank-300-20-4wd-at-218-hp-city-premium-gray-2026/</link>
-    <brand>Tank</brand>
-    <model>300</model>
-    <year>2026</year>
-    <title>Tank 300 Сити Премиум 2026</title>
-    <image_link>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A57TA001446/0/full.webp?v=15c1ac9aafc8</image_link>
-    <price>5249000 RUB</price>
-    <sale_price>4799000 RUB</sale_price>
-    <min_price>4799000 RUB</min_price>
-    <max_price>5249000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Tank 300, Сити Премиум, 2.0 4WD AT (218 л.с.), 2026 г.</description>
-    <exterior_color>Серый</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>EEYFF7A57TA001446</vin>
+    <vin>EEYFF7A57TA002903</vin>
     <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
@@ -170,54 +122,6 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>EEYFF7A57TA003311</id>
-    <link>https://tank-penza.ru/cars/tank-300-20-4wd-at-220-hp-city-adventure-25my-black-2026/</link>
-    <brand>Tank</brand>
-    <model>300</model>
-    <year>2026</year>
-    <title>Tank 300 Сити Драйв 25MY 2026</title>
-    <image_link>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A57TA003311/0/full.webp?v=c8e7e3e942eb</image_link>
-    <price>4799000 RUB</price>
-    <sale_price>4349000 RUB</sale_price>
-    <min_price>4349000 RUB</min_price>
-    <max_price>4799000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Tank 300, Сити Драйв 25MY, 2.0 4WD AT (220 л.с.), 2026 г.</description>
-    <exterior_color>Черный</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>EEYFF7A57TA003311</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>EEYFF7A57TA003312</id>
-    <link>https://tank-penza.ru/cars/tank-300-20-4wd-at-220-hp-city-adventure-25my-black-2026/</link>
-    <brand>Tank</brand>
-    <model>300</model>
-    <year>2026</year>
-    <title>Tank 300 Сити Драйв 25MY 2026</title>
-    <image_link>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A57TA003312/0/full.webp?v=c8e7e3e942eb</image_link>
-    <price>4799000 RUB</price>
-    <sale_price>4349000 RUB</sale_price>
-    <min_price>4349000 RUB</min_price>
-    <max_price>4799000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Tank 300, Сити Драйв 25MY, 2.0 4WD AT (220 л.с.), 2026 г.</description>
-    <exterior_color>Черный</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>EEYFF7A57TA003312</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>EEYFF7A58TA000853</id>
     <link>https://tank-penza.ru/cars/tank-300-20-4wd-at-218-hp-premium-black-2026/</link>
     <brand>Tank</brand>
@@ -238,54 +142,6 @@
     </mileage>
     <body_style>suv</body_style>
     <vin>EEYFF7A58TA000853</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>EEYFF7A58TA000854</id>
-    <link>https://tank-penza.ru/cars/tank-300-20-4wd-at-218-hp-premium-black-2026/</link>
-    <brand>Tank</brand>
-    <model>300</model>
-    <year>2026</year>
-    <title>Tank 300 Премиум 2026</title>
-    <image_link>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A58TA000854/0/full.webp?v=3facb10cae57</image_link>
-    <price>4899000 RUB</price>
-    <sale_price>4449000 RUB</sale_price>
-    <min_price>4449000 RUB</min_price>
-    <max_price>4899000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Tank 300, Премиум, 2.0 4WD AT (218 л.с.), 2026 г.</description>
-    <exterior_color>Черный</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>EEYFF7A58TA000854</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>EEYFF7A58TA000855</id>
-    <link>https://tank-penza.ru/cars/tank-300-20-4wd-at-218-hp-premium-black-2026/</link>
-    <brand>Tank</brand>
-    <model>300</model>
-    <year>2026</year>
-    <title>Tank 300 Премиум 2026</title>
-    <image_link>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A58TA000855/0/full.webp?v=3facb10cae57</image_link>
-    <price>4899000 RUB</price>
-    <sale_price>4449000 RUB</sale_price>
-    <min_price>4449000 RUB</min_price>
-    <max_price>4899000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Tank 300, Премиум, 2.0 4WD AT (218 л.с.), 2026 г.</description>
-    <exterior_color>Черный</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>EEYFF7A58TA000855</vin>
     <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
@@ -314,54 +170,6 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>EEYFF7A59TA000703</id>
-    <link>https://tank-penza.ru/cars/tank-300-20-4wd-at-218-hp-premium-gray-2026/</link>
-    <brand>Tank</brand>
-    <model>300</model>
-    <year>2026</year>
-    <title>Tank 300 Премиум 2026</title>
-    <image_link>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A59TA000703/0/full.webp?v=6cf7bf49a2aa</image_link>
-    <price>4899000 RUB</price>
-    <sale_price>4449000 RUB</sale_price>
-    <min_price>4449000 RUB</min_price>
-    <max_price>4899000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Tank 300, Премиум, 2.0 4WD AT (218 л.с.), 2026 г.</description>
-    <exterior_color>Серый</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>EEYFF7A59TA000703</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>EEYFF7A59TA000704</id>
-    <link>https://tank-penza.ru/cars/tank-300-20-4wd-at-218-hp-premium-gray-2026/</link>
-    <brand>Tank</brand>
-    <model>300</model>
-    <year>2026</year>
-    <title>Tank 300 Премиум 2026</title>
-    <image_link>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A59TA000704/0/full.webp?v=6cf7bf49a2aa</image_link>
-    <price>4899000 RUB</price>
-    <sale_price>4449000 RUB</sale_price>
-    <min_price>4449000 RUB</min_price>
-    <max_price>4899000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Tank 300, Премиум, 2.0 4WD AT (218 л.с.), 2026 г.</description>
-    <exterior_color>Серый</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>EEYFF7A59TA000704</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>LGWFF7A56TJ685431</id>
     <link>https://tank-penza.ru/cars/tank-300-20-4wd-at-218-hp-premium-gray-2026/</link>
     <brand>Tank</brand>
@@ -382,54 +190,6 @@
     </mileage>
     <body_style>suv</body_style>
     <vin>LGWFF7A56TJ685431</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>LGWFF7A56TJ685432</id>
-    <link>https://tank-penza.ru/cars/tank-300-20-4wd-at-218-hp-premium-gray-2026/</link>
-    <brand>Tank</brand>
-    <model>300</model>
-    <year>2026</year>
-    <title>Tank 300 Премиум 2026</title>
-    <image_link>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFF7A56TJ685432/0/full.webp?v=47139f97e934</image_link>
-    <price>4899000 RUB</price>
-    <sale_price>4449000 RUB</sale_price>
-    <min_price>4449000 RUB</min_price>
-    <max_price>4899000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Tank 300, Премиум, 2.0 4WD AT (218 л.с.), 2026 г.</description>
-    <exterior_color>Серый</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>LGWFF7A56TJ685432</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>LGWFF7A56TJ685433</id>
-    <link>https://tank-penza.ru/cars/tank-300-20-4wd-at-218-hp-premium-gray-2026/</link>
-    <brand>Tank</brand>
-    <model>300</model>
-    <year>2026</year>
-    <title>Tank 300 Премиум 2026</title>
-    <image_link>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFF7A56TJ685433/0/full.webp?v=47139f97e934</image_link>
-    <price>4899000 RUB</price>
-    <sale_price>4449000 RUB</sale_price>
-    <min_price>4449000 RUB</min_price>
-    <max_price>4899000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Tank 300, Премиум, 2.0 4WD AT (218 л.с.), 2026 г.</description>
-    <exterior_color>Серый</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>LGWFF7A56TJ685433</vin>
     <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
@@ -458,50 +218,50 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>LGWFF7A58TJ679731</id>
-    <link>https://tank-penza.ru/cars/tank-300-20-4wd-at-218-hp-premium-gray-2026/</link>
+    <id>LGWFF8A63TM617617</id>
+    <link>https://tank-penza.ru/cars/tank-400-20-4wd-at-245-hp-premium-25my-black-2026/</link>
     <brand>Tank</brand>
-    <model>300</model>
+    <model>400</model>
     <year>2026</year>
-    <title>Tank 300 Премиум 2026</title>
-    <image_link>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFF7A58TJ679731/0/full.webp?v=9b429b812884</image_link>
-    <price>4899000 RUB</price>
-    <sale_price>4449000 RUB</sale_price>
-    <min_price>4449000 RUB</min_price>
-    <max_price>4899000 RUB</max_price>
+    <title>Tank 400 Премиум 25MY 2026</title>
+    <image_link>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFF8A63TM617617/0/full.webp?v=a1e13889ffcf</image_link>
+    <price>6299000 RUB</price>
+    <sale_price>5799000 RUB</sale_price>
+    <min_price>5799000 RUB</min_price>
+    <max_price>6299000 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Tank 300, Премиум, 2.0 4WD AT (218 л.с.), 2026 г.</description>
-    <exterior_color>Серый</exterior_color>
+    <description>Автомобиль Tank 400, Премиум 25MY, 2.0 4WD AT (245 л.с.), 2026 г.</description>
+    <exterior_color>Черный</exterior_color>
     <mileage>
       <value>0</value>
       <unit>KM</unit>
     </mileage>
     <body_style>suv</body_style>
-    <vin>LGWFF7A58TJ679731</vin>
-    <availability>в наличии</availability>
+    <vin>LGWFF8A63TM617617</vin>
+    <availability>на заказ</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>LGWFF7A58TJ679732</id>
-    <link>https://tank-penza.ru/cars/tank-300-20-4wd-at-218-hp-premium-gray-2026/</link>
+    <id>LGWFF8A64TM618775</id>
+    <link>https://tank-penza.ru/cars/tank-400-20-4wd-at-245-hp-premium-25my-black-2026/</link>
     <brand>Tank</brand>
-    <model>300</model>
+    <model>400</model>
     <year>2026</year>
-    <title>Tank 300 Премиум 2026</title>
-    <image_link>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFF7A58TJ679732/0/full.webp?v=9b429b812884</image_link>
-    <price>4899000 RUB</price>
-    <sale_price>4449000 RUB</sale_price>
-    <min_price>4449000 RUB</min_price>
-    <max_price>4899000 RUB</max_price>
+    <title>Tank 400 Премиум 25MY 2026</title>
+    <image_link>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFF8A63TM617617/0/full.webp?v=a1e13889ffcf</image_link>
+    <price>6299000 RUB</price>
+    <sale_price>5799000 RUB</sale_price>
+    <min_price>5799000 RUB</min_price>
+    <max_price>6299000 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Tank 300, Премиум, 2.0 4WD AT (218 л.с.), 2026 г.</description>
-    <exterior_color>Серый</exterior_color>
+    <description>Автомобиль Tank 400, Премиум 25MY, 2.0 4WD AT (245 л.с.), 2026 г.</description>
+    <exterior_color>Черный</exterior_color>
     <mileage>
       <value>0</value>
       <unit>KM</unit>
     </mileage>
     <body_style>suv</body_style>
-    <vin>LGWFF7A58TJ679732</vin>
+    <vin>LGWFF8A64TM618775</vin>
     <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
@@ -530,54 +290,6 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>LGWFF8A66TM612750</id>
-    <link>https://tank-penza.ru/cars/tank-400-20-4wd-at-245-hp-premium-25my-silver-2026/</link>
-    <brand>Tank</brand>
-    <model>400</model>
-    <year>2026</year>
-    <title>Tank 400 Премиум 25MY 2026</title>
-    <image_link>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFF8A66TM612750/0/full.webp?v=a79801d492e7</image_link>
-    <price>6299000 RUB</price>
-    <sale_price>5799000 RUB</sale_price>
-    <min_price>5799000 RUB</min_price>
-    <max_price>6299000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Tank 400, Премиум 25MY, 2.0 4WD AT (245 л.с.), 2026 г.</description>
-    <exterior_color>Серебряный</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>LGWFF8A66TM612750</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>LGWFF8A66TM612751</id>
-    <link>https://tank-penza.ru/cars/tank-400-20-4wd-at-245-hp-premium-25my-silver-2026/</link>
-    <brand>Tank</brand>
-    <model>400</model>
-    <year>2026</year>
-    <title>Tank 400 Премиум 25MY 2026</title>
-    <image_link>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFF8A66TM612751/0/full.webp?v=a79801d492e7</image_link>
-    <price>6299000 RUB</price>
-    <sale_price>5799000 RUB</sale_price>
-    <min_price>5799000 RUB</min_price>
-    <max_price>6299000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Tank 400, Премиум 25MY, 2.0 4WD AT (245 л.с.), 2026 г.</description>
-    <exterior_color>Серебряный</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>LGWFF8A66TM612751</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>LGWFF9A61TM615855</id>
     <link>https://tank-penza.ru/cars/tank-500-30-4wd-at-299-hp-premium-25my-black-2026/</link>
     <brand>Tank</brand>
@@ -602,54 +314,6 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>LGWFF9A61TM615856</id>
-    <link>https://tank-penza.ru/cars/tank-500-30-4wd-at-299-hp-premium-25my-black-2026/</link>
-    <brand>Tank</brand>
-    <model>500</model>
-    <year>2026</year>
-    <title>Tank 500 Премиум 25MY 2026</title>
-    <image_link>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFF9A61TM615856/0/full.webp?v=08c3b49ad45a</image_link>
-    <price>8449000 RUB</price>
-    <sale_price>7599000 RUB</sale_price>
-    <min_price>7599000 RUB</min_price>
-    <max_price>8449000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Tank 500, Премиум 25MY, 3.0 4WD AT (299 л.с.), 2026 г.</description>
-    <exterior_color>Черный</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>LGWFF9A61TM615856</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>LGWFF9A61TM615857</id>
-    <link>https://tank-penza.ru/cars/tank-500-30-4wd-at-299-hp-premium-25my-black-2026/</link>
-    <brand>Tank</brand>
-    <model>500</model>
-    <year>2026</year>
-    <title>Tank 500 Премиум 25MY 2026</title>
-    <image_link>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFF9A61TM615857/0/full.webp?v=08c3b49ad45a</image_link>
-    <price>8449000 RUB</price>
-    <sale_price>7599000 RUB</sale_price>
-    <min_price>7599000 RUB</min_price>
-    <max_price>8449000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Tank 500, Премиум 25MY, 3.0 4WD AT (299 л.с.), 2026 г.</description>
-    <exterior_color>Черный</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>LGWFF9A61TM615857</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>LGWFF9A67TM615925</id>
     <link>https://tank-penza.ru/cars/tank-500-30-4wd-at-299-hp-premium-25my-black-2026/</link>
     <brand>Tank</brand>
@@ -670,54 +334,6 @@
     </mileage>
     <body_style>suv</body_style>
     <vin>LGWFF9A67TM615925</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>LGWFF9A67TM615926</id>
-    <link>https://tank-penza.ru/cars/tank-500-30-4wd-at-299-hp-premium-25my-black-2026/</link>
-    <brand>Tank</brand>
-    <model>500</model>
-    <year>2026</year>
-    <title>Tank 500 Премиум 25MY 2026</title>
-    <image_link>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFF9A67TM615926/0/full.webp?v=2087b5bf8c66</image_link>
-    <price>8449000 RUB</price>
-    <sale_price>7599000 RUB</sale_price>
-    <min_price>7599000 RUB</min_price>
-    <max_price>8449000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Tank 500, Премиум 25MY, 3.0 4WD AT (299 л.с.), 2026 г.</description>
-    <exterior_color>Черный</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>LGWFF9A67TM615926</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>LGWFF9A67TM615927</id>
-    <link>https://tank-penza.ru/cars/tank-500-30-4wd-at-299-hp-premium-25my-black-2026/</link>
-    <brand>Tank</brand>
-    <model>500</model>
-    <year>2026</year>
-    <title>Tank 500 Премиум 25MY 2026</title>
-    <image_link>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFF9A67TM615927/0/full.webp?v=2087b5bf8c66</image_link>
-    <price>8449000 RUB</price>
-    <sale_price>7599000 RUB</sale_price>
-    <min_price>7599000 RUB</min_price>
-    <max_price>8449000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Tank 500, Премиум 25MY, 3.0 4WD AT (299 л.с.), 2026 г.</description>
-    <exterior_color>Черный</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>LGWFF9A67TM615927</vin>
     <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>

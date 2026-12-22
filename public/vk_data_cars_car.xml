@@ -24,6 +24,8 @@
         <image>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A52TA002954/3/full.webp?v=847b57b113f3</image>
         <image>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A52TA002954/4/full.webp?v=742c821abcc3</image>
         <image>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A52TA002954/5/full.webp?v=a8968dc35742</image>
+        <image>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A52TA002954/6/full.webp?v=3c0911dc775a</image>
+        <image>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A52TA002954/7/full.webp?v=4366f968ea33</image>
       </images>
     </car>
     <car>
@@ -47,6 +49,8 @@
         <image>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A52TA004381/1/full.webp?v=0963835cc603</image>
         <image>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A52TA004381/2/full.webp?v=0d66ef00c144</image>
         <image>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A52TA004381/3/full.webp?v=1aefb3356622</image>
+        <image>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A52TA004381/4/full.webp?v=d99f874973b5</image>
+        <image>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A52TA004381/5/full.webp?v=dc49a6741dea</image>
       </images>
     </car>
     <car>
@@ -149,43 +153,8 @@
         <image>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A57TA002903/3/full.webp?v=647b5872c1c2</image>
         <image>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A57TA002903/4/full.webp?v=4d1210eab043</image>
         <image>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A57TA002903/5/full.webp?v=7e8cfb260e23</image>
-      </images>
-    </car>
-    <car>
-      <unique_id>EEYFF7A57TA003310</unique_id>
-      <url>https://tank-penza.ru/cars/tank-300-20-4wd-at-220-hp-city-adventure-25my-black-2026/</url>
-      <mark_id>Tank</mark_id>
-      <folder_id>300</folder_id>
-      <year>2026</year>
-      <vin>EEYFF7A57TA003310</vin>
-      <price>4799000</price>
-      <sale_price>4349000</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>450000</max_benefit>
-      <color>черный</color>
-      <availability>В наличии</availability>
-      <body_type>Внедорожник</body_type>
-      <description>Автомобиль Tank 300, Сити Драйв 25MY, 2.0 4WD AT (220 л.с.), 2026 г., черный</description>
-      <images>
-        <image>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A57TA003310/0/full.webp?v=c8e7e3e942eb</image>
-        <image>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A57TA003310/1/full.webp?v=566fb9db79e4</image>
-        <image>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A57TA003310/2/full.webp?v=5092f13938a1</image>
-        <image>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A57TA003310/3/full.webp?v=1c4a5e21aaf0</image>
-        <image>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A57TA003310/4/full.webp?v=21a49526db0c</image>
-        <image>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A57TA003310/5/full.webp?v=b68aef7cae39</image>
-        <image>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A57TA003310/6/full.webp?v=52efae0226b1</image>
-        <image>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A57TA003310/7/full.webp?v=b185b10dfb0e</image>
-        <image>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A57TA003310/8/full.webp?v=f7f4b9f96423</image>
-        <image>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A57TA003310/9/full.webp?v=fa9b863ced75</image>
-        <image>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A57TA003310/10/full.webp?v=ba32ef0e41ac</image>
-        <image>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A57TA003310/11/full.webp?v=18c05443a187</image>
-        <image>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A57TA003310/12/full.webp?v=e4bcee4627fb</image>
-        <image>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A57TA003310/13/full.webp?v=ea4b6b6feb14</image>
-        <image>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A57TA003310/14/full.webp?v=d22a688a21c1</image>
-        <image>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A57TA003310/15/full.webp?v=c3bd8b641310</image>
-        <image>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A57TA003310/16/full.webp?v=d24d3941961c</image>
-        <image>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A57TA003310/17/full.webp?v=722c40cf2f2f</image>
+        <image>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A57TA002903/6/full.webp?v=1f9654031802</image>
+        <image>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A57TA002903/7/full.webp?v=bf95450649a3</image>
       </images>
     </car>
     <car>
@@ -361,6 +330,8 @@
         <image>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFF8A61TM618300/1/full.webp?v=c201e1047318</image>
         <image>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFF8A61TM618300/2/full.webp?v=904c23cb9b32</image>
         <image>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFF8A61TM618300/3/full.webp?v=487a5a680795</image>
+        <image>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFF8A61TM618300/4/full.webp?v=23a09cc230ad</image>
+        <image>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFF8A61TM618300/5/full.webp?v=87fbdcf4de9c</image>
       </images>
     </car>
     <car>
@@ -386,6 +357,8 @@
         <image>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFF8A63TM617617/3/full.webp?v=bcfa5297acef</image>
         <image>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFF8A63TM617617/4/full.webp?v=5ecc99fc7880</image>
         <image>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFF8A63TM617617/5/full.webp?v=3e975ee72c55</image>
+        <image>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFF8A63TM617617/6/full.webp?v=c03bf85a6c5c</image>
+        <image>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFF8A63TM617617/7/full.webp?v=c5abbee8e3f3</image>
       </images>
     </car>
     <car>
@@ -405,12 +378,8 @@
       <body_type>Внедорожник</body_type>
       <description>Автомобиль Tank 400, Премиум 25MY, 2.0 4WD AT (245 л.с.), 2026 г., черный</description>
       <images>
-        <image>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFF8A63TM617617/0/full.webp?v=a1e13889ffcf</image>
-        <image>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFF8A63TM617617/1/full.webp?v=4a79f6c2892e</image>
-        <image>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFF8A63TM617617/2/full.webp?v=0b5436f85ffc</image>
-        <image>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFF8A63TM617617/3/full.webp?v=bcfa5297acef</image>
-        <image>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFF8A63TM617617/4/full.webp?v=5ecc99fc7880</image>
-        <image>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFF8A63TM617617/5/full.webp?v=3e975ee72c55</image>
+        <image>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFF8A64TM618775/0/full.webp?v=0b0ed022daf9</image>
+        <image>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFF8A64TM618775/1/full.webp?v=ae1f5f55886f</image>
       </images>
     </car>
     <car>
@@ -527,6 +496,27 @@
         <image>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFF9A67TM615925/17/full.webp?v=e9cda9605dea</image>
         <image>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFF9A67TM615925/18/full.webp?v=bda1df783684</image>
         <image>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFF9A67TM615925/19/full.webp?v=1fd339e70169</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>LGWFGUA76TH951955</unique_id>
+      <url>https://tank-penza.ru/cars/tank-700-30hyb-4wd-at-517-hp-techno-premium-25my-black-2026/</url>
+      <mark_id>Tank</mark_id>
+      <folder_id>700</folder_id>
+      <year>2026</year>
+      <vin>LGWFGUA76TH951955</vin>
+      <price>12999000</price>
+      <sale_price>12599000</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>400000</max_benefit>
+      <color>черный</color>
+      <availability>В наличии</availability>
+      <body_type>Внедорожник</body_type>
+      <description>Автомобиль Tank 700, Техно Премиум 25MY, 3.0hyb 4WD AT (517 л.с.), 2026 г., черный</description>
+      <images>
+        <image>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFGUA76TH951955/0/full.webp?v=91b546bb934b</image>
+        <image>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFGUA76TH951955/1/full.webp?v=45638e1c9413</image>
       </images>
     </car>
   </cars>

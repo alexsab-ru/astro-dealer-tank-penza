@@ -122,30 +122,6 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>EEYFF7A57TA003310</id>
-    <link>https://tank-penza.ru/cars/tank-300-20-4wd-at-220-hp-city-adventure-25my-black-2026/</link>
-    <brand>Tank</brand>
-    <model>300</model>
-    <year>2026</year>
-    <title>Tank 300 Сити Драйв 25MY 2026</title>
-    <image_link>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A57TA003310/0/full.webp?v=c8e7e3e942eb</image_link>
-    <price>4799000 RUB</price>
-    <sale_price>4349000 RUB</sale_price>
-    <min_price>4349000 RUB</min_price>
-    <max_price>4799000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Tank 300, Сити Драйв 25MY, 2.0 4WD AT (220 л.с.), 2026 г.</description>
-    <exterior_color>Черный</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>EEYFF7A57TA003310</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>EEYFF7A58TA000853</id>
     <link>https://tank-penza.ru/cars/tank-300-20-4wd-at-218-hp-premium-black-2026/</link>
     <brand>Tank</brand>
@@ -296,7 +272,7 @@
     <model>400</model>
     <year>2026</year>
     <title>Tank 400 Премиум 25MY 2026</title>
-    <image_link>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFF8A63TM617617/0/full.webp?v=a1e13889ffcf</image_link>
+    <image_link>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFF8A64TM618775/0/full.webp?v=0b0ed022daf9</image_link>
     <price>6299000 RUB</price>
     <sale_price>5799000 RUB</sale_price>
     <min_price>5799000 RUB</min_price>
@@ -382,6 +358,30 @@
     </mileage>
     <body_style>suv</body_style>
     <vin>LGWFF9A67TM615925</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>LGWFGUA76TH951955</id>
+    <link>https://tank-penza.ru/cars/tank-700-30hyb-4wd-at-517-hp-techno-premium-25my-black-2026/</link>
+    <brand>Tank</brand>
+    <model>700</model>
+    <year>2026</year>
+    <title>Tank 700 Техно Премиум 25MY 2026</title>
+    <image_link>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFGUA76TH951955/0/full.webp?v=91b546bb934b</image_link>
+    <price>12999000 RUB</price>
+    <sale_price>12599000 RUB</sale_price>
+    <min_price>12599000 RUB</min_price>
+    <max_price>12999000 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Tank 700, Техно Премиум 25MY, 3.0hyb 4WD AT (517 л.с.), 2026 г.</description>
+    <exterior_color>Черный</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>suv</body_style>
+    <vin>LGWFGUA76TH951955</vin>
     <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>

@@ -30,35 +30,8 @@
         <image>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A52TA002954/9/full.webp?v=52a009e8337d</image>
         <image>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A52TA002954/10/full.webp?v=6bd7c1638f9a</image>
         <image>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A52TA002954/11/full.webp?v=2873d6f1a1c3</image>
-      </images>
-    </car>
-    <car>
-      <unique_id>EEYFF7A52TA004381</unique_id>
-      <url>https://tank-penza.ru/cars/tank-300-20-4wd-at-220-hp-city-adventure-25my-white-2026/</url>
-      <mark_id>Tank</mark_id>
-      <folder_id>300</folder_id>
-      <year>2026</year>
-      <vin>EEYFF7A52TA004381</vin>
-      <price>4799000</price>
-      <sale_price>4349000</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>450000</max_benefit>
-      <color>белый</color>
-      <availability>В наличии</availability>
-      <body_type>Внедорожник</body_type>
-      <description>Автомобиль Tank 300, Сити Драйв 25MY, 2.0 4WD AT (220 л.с.), 2026 г., белый</description>
-      <images>
-        <image>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A52TA004381/0/full.webp?v=e909142f7c20</image>
-        <image>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A52TA004381/1/full.webp?v=0963835cc603</image>
-        <image>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A52TA004381/2/full.webp?v=0d66ef00c144</image>
-        <image>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A52TA004381/3/full.webp?v=1aefb3356622</image>
-        <image>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A52TA004381/4/full.webp?v=d99f874973b5</image>
-        <image>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A52TA004381/5/full.webp?v=dc49a6741dea</image>
-        <image>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A52TA004381/6/full.webp?v=7b8edd48036f</image>
-        <image>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A52TA004381/7/full.webp?v=1cbeef66002e</image>
-        <image>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A52TA004381/8/full.webp?v=319902d386dc</image>
-        <image>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A52TA004381/9/full.webp?v=c66fc4c44edc</image>
+        <image>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A52TA002954/12/full.webp?v=c7334174e78e</image>
+        <image>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A52TA002954/13/full.webp?v=35153cb90007</image>
       </images>
     </car>
     <car>
@@ -167,6 +140,8 @@
         <image>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A57TA002903/9/full.webp?v=0026b7d5ef72</image>
         <image>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A57TA002903/10/full.webp?v=5ea161b01569</image>
         <image>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A57TA002903/11/full.webp?v=4d415831cfc6</image>
+        <image>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A57TA002903/12/full.webp?v=74954a9e5b7b</image>
+        <image>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A57TA002903/13/full.webp?v=9f36e01a97d5</image>
       </images>
     </car>
     <car>
@@ -348,6 +323,8 @@
         <image>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFF8A61TM618300/7/full.webp?v=f2fd38a612fb</image>
         <image>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFF8A61TM618300/8/full.webp?v=16735c77796a</image>
         <image>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFF8A61TM618300/9/full.webp?v=45e9558fc03e</image>
+        <image>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFF8A61TM618300/10/full.webp?v=72fa426bbc77</image>
+        <image>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFF8A61TM618300/11/full.webp?v=28e3e615257f</image>
       </images>
     </car>
     <car>
@@ -379,6 +356,8 @@
         <image>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFF8A63TM617617/9/full.webp?v=629885da6f62</image>
         <image>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFF8A63TM617617/10/full.webp?v=5c5e4f4dfe02</image>
         <image>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFF8A63TM617617/11/full.webp?v=f14ac292ee42</image>
+        <image>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFF8A63TM617617/12/full.webp?v=09c4012a6759</image>
+        <image>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFF8A63TM617617/13/full.webp?v=e9bfcf9bee40</image>
       </images>
     </car>
     <car>
@@ -404,6 +383,8 @@
         <image>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFF8A64TM618775/3/full.webp?v=961a2bd005ec</image>
         <image>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFF8A64TM618775/4/full.webp?v=b8102bd6547e</image>
         <image>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFF8A64TM618775/5/full.webp?v=c23fa06ac6a2</image>
+        <image>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFF8A64TM618775/6/full.webp?v=034a71765561</image>
+        <image>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFF8A64TM618775/7/full.webp?v=977b75a3b408</image>
       </images>
     </car>
     <car>
@@ -545,6 +526,8 @@
         <image>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFGUA76TH951955/3/full.webp?v=217e432068a1</image>
         <image>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFGUA76TH951955/4/full.webp?v=5bfbd1d9a5d1</image>
         <image>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFGUA76TH951955/5/full.webp?v=dac9c93caa04</image>
+        <image>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFGUA76TH951955/6/full.webp?v=42130e94d12a</image>
+        <image>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFGUA76TH951955/7/full.webp?v=080e3e07b4fb</image>
       </images>
     </car>
   </cars>

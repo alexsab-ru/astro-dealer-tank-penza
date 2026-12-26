@@ -2,54 +2,6 @@
 <channel>
   <title>Автомобили</title>
   <item>
-    <id>EEYFF7A52TA002954</id>
-    <link>https://tank-penza.ru/cars/tank-300-20-4wd-at-220-hp-city-premium-25my-gray-2026/</link>
-    <brand>Tank</brand>
-    <model>300</model>
-    <year>2026</year>
-    <title>Tank 300 Сити Премиум 25MY 2026</title>
-    <image_link>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A52TA002954/0/full.webp?v=dddb2b7e7a6c</image_link>
-    <price>5249000 RUB</price>
-    <sale_price>4949000 RUB</sale_price>
-    <min_price>4949000 RUB</min_price>
-    <max_price>5249000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Tank 300, Сити Премиум 25MY, 2.0 4WD AT (220 л.с.), 2026 г.</description>
-    <exterior_color>Серый</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>EEYFF7A52TA002954</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>EEYFF7A52TA002955</id>
-    <link>https://tank-penza.ru/cars/tank-300-20-4wd-at-220-hp-city-premium-25my-gray-2026/</link>
-    <brand>Tank</brand>
-    <model>300</model>
-    <year>2026</year>
-    <title>Tank 300 Сити Премиум 25MY 2026</title>
-    <image_link>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A52TA002955/0/full.webp?v=dddb2b7e7a6c</image_link>
-    <price>5249000 RUB</price>
-    <sale_price>4949000 RUB</sale_price>
-    <min_price>4949000 RUB</min_price>
-    <max_price>5249000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Tank 300, Сити Премиум 25MY, 2.0 4WD AT (220 л.с.), 2026 г.</description>
-    <exterior_color>Серый</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>EEYFF7A52TA002955</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>EEYFF7A53TA001991</id>
     <link>https://tank-penza.ru/cars/tank-300-20-4wd-at-218-hp-premium-black-2026/</link>
     <brand>Tank</brand>

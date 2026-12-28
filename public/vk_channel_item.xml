@@ -242,54 +242,6 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>LGWFF8A61TM618300</id>
-    <link>https://tank-penza.ru/cars/tank-400-20-4wd-at-245-hp-premium-25my-gray-2026/</link>
-    <brand>Tank</brand>
-    <model>400</model>
-    <year>2026</year>
-    <title>Tank 400 Премиум 25MY 2026</title>
-    <image_link>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFF8A61TM618300/0/full.webp?v=0147e9bf1c3b</image_link>
-    <price>6299000 RUB</price>
-    <sale_price>5799000 RUB</sale_price>
-    <min_price>5799000 RUB</min_price>
-    <max_price>6299000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Tank 400, Премиум 25MY, 2.0 4WD AT (245 л.с.), 2026 г.</description>
-    <exterior_color>Серый</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>LGWFF8A61TM618300</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>LGWFF8A61TM618301</id>
-    <link>https://tank-penza.ru/cars/tank-400-20-4wd-at-245-hp-premium-25my-gray-2026/</link>
-    <brand>Tank</brand>
-    <model>400</model>
-    <year>2026</year>
-    <title>Tank 400 Премиум 25MY 2026</title>
-    <image_link>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFF8A61TM618301/0/full.webp?v=0147e9bf1c3b</image_link>
-    <price>6299000 RUB</price>
-    <sale_price>5799000 RUB</sale_price>
-    <min_price>5799000 RUB</min_price>
-    <max_price>6299000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Tank 400, Премиум 25MY, 2.0 4WD AT (245 л.с.), 2026 г.</description>
-    <exterior_color>Серый</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>LGWFF8A61TM618301</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>LGWFF8A63TM617617</id>
     <link>https://tank-penza.ru/cars/tank-400-20-4wd-at-245-hp-premium-25my-black-2026/</link>
     <brand>Tank</brand>
@@ -335,54 +287,6 @@
     <body_style>suv</body_style>
     <vin>LGWFF8A63TM617618</vin>
     <availability>на заказ</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>LGWFF8A64TM618775</id>
-    <link>https://tank-penza.ru/cars/tank-400-20-4wd-at-245-hp-premium-25my-black-2026/</link>
-    <brand>Tank</brand>
-    <model>400</model>
-    <year>2026</year>
-    <title>Tank 400 Премиум 25MY 2026</title>
-    <image_link>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFF8A64TM618775/0/full.webp?v=0b0ed022daf9</image_link>
-    <price>6299000 RUB</price>
-    <sale_price>5799000 RUB</sale_price>
-    <min_price>5799000 RUB</min_price>
-    <max_price>6299000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Tank 400, Премиум 25MY, 2.0 4WD AT (245 л.с.), 2026 г.</description>
-    <exterior_color>Черный</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>LGWFF8A64TM618775</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>LGWFF8A64TM618776</id>
-    <link>https://tank-penza.ru/cars/tank-400-20-4wd-at-245-hp-premium-25my-black-2026/</link>
-    <brand>Tank</brand>
-    <model>400</model>
-    <year>2026</year>
-    <title>Tank 400 Премиум 25MY 2026</title>
-    <image_link>https://img.upspace.ru/cars/tank-penza.ru/new/LGWFF8A64TM618776/0/full.webp?v=0b0ed022daf9</image_link>
-    <price>6299000 RUB</price>
-    <sale_price>5799000 RUB</sale_price>
-    <min_price>5799000 RUB</min_price>
-    <max_price>6299000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Tank 400, Премиум 25MY, 2.0 4WD AT (245 л.с.), 2026 г.</description>
-    <exterior_color>Черный</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>LGWFF8A64TM618776</vin>
-    <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>

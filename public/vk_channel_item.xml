@@ -2,54 +2,6 @@
 <channel>
   <title>Автомобили</title>
   <item>
-    <id>EEYFF7A53TA001991</id>
-    <link>https://tank-penza.ru/cars/tank-300-20-4wd-at-218-hp-premium-black-2026/</link>
-    <brand>Tank</brand>
-    <model>300</model>
-    <year>2026</year>
-    <title>Tank 300 Премиум 2026</title>
-    <image_link>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A53TA001991/0/full.webp?v=a9c0d0fafa3f</image_link>
-    <price>4899000 RUB</price>
-    <sale_price>4449000 RUB</sale_price>
-    <min_price>4449000 RUB</min_price>
-    <max_price>4899000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Tank 300, Премиум, 2.0 4WD AT (218 л.с.), 2026 г.</description>
-    <exterior_color>Черный</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>EEYFF7A53TA001991</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>EEYFF7A53TA001992</id>
-    <link>https://tank-penza.ru/cars/tank-300-20-4wd-at-218-hp-premium-black-2026/</link>
-    <brand>Tank</brand>
-    <model>300</model>
-    <year>2026</year>
-    <title>Tank 300 Премиум 2026</title>
-    <image_link>https://img.upspace.ru/cars/tank-penza.ru/new/EEYFF7A53TA001992/0/full.webp?v=a9c0d0fafa3f</image_link>
-    <price>4899000 RUB</price>
-    <sale_price>4449000 RUB</sale_price>
-    <min_price>4449000 RUB</min_price>
-    <max_price>4899000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Tank 300, Премиум, 2.0 4WD AT (218 л.с.), 2026 г.</description>
-    <exterior_color>Черный</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>EEYFF7A53TA001992</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>EEYFF7A58TA000853</id>
     <link>https://tank-penza.ru/cars/tank-300-20-4wd-at-218-hp-premium-black-2026/</link>
     <brand>Tank</brand>
